@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Yarakala Rajesh is an aspiring software engineer building practical, accessible web applications.">
+    <title>Yarakala Rajesh — Aspiring Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Yarakala Rajesh, home">Yarakala Rajesh</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a class="nav-home" href="#home">Home</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#project-1">Projects</a>
+          <a href="#coding-profiles">Coding Profiles</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+          <button class="nav-avatar" type="button" aria-label="Contact details" aria-expanded="false" aria-controls="contact-popover">R</button>
+        </nav>
+        <aside class="contact-popover" id="contact-popover" aria-label="Contact details" hidden>
+          <p>Email</p>
+          <a href="mailto:rrajesh6869@gmail.com">rrajesh6869@gmail.com</a>
+          <p>Phone</p>
+          <a href="tel:+919398314465">+91 93983 14465</a>
+        </aside>
+      </header>
+
+      <main>
+        <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img src="assets/rajesh-portrait.jpeg" alt="Portrait of Yarakala Rajesh">
+            </div>
+          </div>
+          <div class="hero-copy">
+            <h1 id="hero-title">Yarakala Rajesh</h1>
+            <p class="hero-role">Open to opportunities in</p>
+            <ul class="hero-roles">
+              <li>Software Engineering</li>
+              <li>Web Development</li>
+              <li>Python Development</li>
+            </ul>
+            <a class="button linkedin-profile-link" href="https://www.linkedin.com/in/rajesh-goud-b43574338/" target="_blank" rel="noreferrer" aria-label="View Yarakala Rajesh's LinkedIn profile">LinkedIn <span aria-hidden="true">↗</span></a>
+            <div class="hero-meta">
+              <span>B.Tech · Sreenidhi University</span>
+              <span>Telangana, India</span>
+            </div>
+            <div class="hero-actions hero-resume-actions">
+              <a class="button resume-view" href="assets/rajesh-resume.pdf" target="_blank" rel="noreferrer">View Résumé</a>
+              <a class="button resume-download" href="assets/rajesh-resume.pdf" download>Download Résumé</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="featured-section section-wrap section-line" id="project-1">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">PROJECT 1</div>
+              <h2>JanYojana <em>Portal.</em></h2>
+            </div>
+            <p>A public-service project focused on making government scheme information easier to find and understand.</p>
+          </div>
+          <nav class="project-navigation" aria-label="Project navigation">
+            <span class="project-nav-placeholder" aria-hidden="true"></span>
+            <span class="project-nav-count">Project 1 of 2</span>
+            <a href="#project-2">Next Project <span aria-hidden="true">→</span></a>
+          </nav>
+          <div class="featured-project-layout">
+            <div class="featured-project-copy">
+              <div class="featured-project-status"><span class="status-dot"></span> PYTHON · MYSQL <span>2026</span></div>
+              <p>Designed to help rural users discover relevant government schemes, check eligibility, and understand how to apply. The portal includes an AI-powered assistant and voice explanations in Telugu, Hindi, and English.</p>
+              <div class="featured-project-highlights">
+                <span>Scheme discovery</span><span>Eligibility checks</span><span>Multilingual voice</span>
+              </div>
+            </div>
+            <div class="featured-project-preview" aria-label="Illustration of the JanYojana Portal interface">
+              <div class="scheme-window">
+                <div class="scheme-head"><span class="scheme-mark">J</span><span>JanYojana <small>GOVERNMENT SCHEME GUIDE</small></span><span class="scheme-lang">EN&nbsp;⌄</span></div>
+                <div class="scheme-body">
+                  <span class="scheme-overline">SUPPORT THAT FINDS YOU</span>
+                  <strong>Discover schemes<br>made for you.</strong>
+                  <span class="scheme-pill">Check my eligibility&nbsp; →</span>
+                </div>
+                <div class="scheme-footer"><span>◉ Telugu</span><span>◉ हिंदी</span><span>◉ English</span><span>♫ Listen</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-accordions">
+            <details>
+              <summary>What's the Problem?</summary>
+              <p>Finding relevant government schemes and understanding eligibility or application steps can be difficult. JanYojana is designed to make that information easier to navigate, especially for rural and multilingual users.</p>
+            </details>
+            <details>
+              <summary>What's the Solution?</summary>
+              <p>A single portal brings scheme discovery, eligibility checking, and application guidance together, supported by an AI-powered assistant and spoken explanations.</p>
+            </details>
+            <details>
+              <summary>Key Features</summary>
+              <ul>
+                <li>Government scheme discovery and eligibility checking</li>
+                <li>Application guidance and an AI-powered assistant</li>
+                <li>Voice explanations in Telugu, Hindi, and English</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Technology Stack</summary>
+              <div class="tag-list"><span>Python</span><span>MySQL</span></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="featured-section section-wrap section-line" id="project-2">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">PROJECT 2</div>
+              <h2>E-commerce <em>Platform.</em></h2>
+            </div>
+            <p>A social shopping experience for discovering products, connecting with friends, and shopping together.</p>
+          </div>
+          <nav class="project-navigation" aria-label="Project navigation">
+            <a href="#project-1"><span aria-hidden="true">←</span> Previous Project</a>
+            <span class="project-nav-count">Project 2 of 2</span>
+            <span class="project-nav-placeholder" aria-hidden="true"></span>
+          </nav>
+          <div class="featured-project-layout">
+            <div class="featured-project-copy">
+              <div class="featured-project-status"><span class="status-dot"></span> PYTHON <span>2025</span></div>
+              <p>A social shopping experience for discovering products, connecting with friends, sharing finds, and shopping together. Earn and redeem reward points on orders.</p>
+              <div class="featured-project-highlights">
+                <span>Product discovery</span><span>Social shopping</span><span>Reward points</span>
+              </div>
+            </div>
+            <div class="featured-project-preview ecommerce-preview" aria-label="Illustration of the E-commerce Platform interface">
+              <div class="shop-window">
+                <div class="shop-header"><span>goodthings<span class="shop-dot">.</span></span><span>discover&nbsp;&nbsp; community&nbsp;&nbsp; bag (2)</span></div>
+                <div class="shop-title">Find your next<br><em>favourite thing.</em></div>
+                <div class="shop-products">
+                  <div class="product product-one"><span>✳</span><small>DAILY OBJECTS</small></div>
+                  <div class="product product-two"><span>◒</span><small>WEEKEND FINDS</small></div>
+                  <div class="product product-three"><span>✿</span><small>FOR YOUR SPACE</small></div>
+                </div>
+                <div class="shop-reward">✦ &nbsp; YOU HAVE 240 REWARD POINTS</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-accordions">
+            <details>
+              <summary>What's the Problem?</summary>
+              <p>Product discovery can feel disconnected from the friends and communities people want to share their finds with.</p>
+            </details>
+            <details>
+              <summary>What's the Solution?</summary>
+              <p>A social shopping platform brings product discovery, sharing, friend connections, and shopping together into one experience.</p>
+            </details>
+            <details>
+              <summary>Key Features</summary>
+              <ul>
+                <li>Discover and share products with friends</li>
+                <li>Friend connections and group shopping features</li>
+                <li>Earn and redeem reward points on orders</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Technology Stack</summary>
+              <div class="tag-list"><span>Python</span></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="skills-section section-wrap section-line" id="skills">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker"><span>03</span> / TECHNICAL CAPABILITIES</div>
+              <h2>Technical Expertise</h2>
+            </div>
+          </div>
+          <div class="skills-layout">
+            <div class="skill-group" role="button" tabindex="0" aria-haspopup="dialog" data-skill="programming" aria-label="Programming languages, 2 skills">
+              <div class="skill-icons" aria-hidden="true">
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="M12 3H8a3 3 0 0 0-3 3v3h8v2H5v4a3 3 0 0 0 3 3h2v-3a3 3 0 0 1 3-3h3a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3h-4v5h-2V3Z" fill="#58a6d8"/><path d="M12 21h4a3 3 0 0 0 3-3v-3h-8v-2h8V9a3 3 0 0 0-3-3h-2v3a3 3 0 0 1-3 3H8a3 3 0 0 0-3 3v3a3 3 0 0 0 3 3h4v-5h2v5Z" fill="#ffd343"/><circle cx="9" cy="6" r="1" fill="#101820"/><circle cx="15" cy="18" r="1" fill="#101820"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="M8 4c3 2-2 3 1 6M15 3c3 2-2 4 1 6" fill="none" stroke="#f59a23" stroke-linecap="round" stroke-width="2"/><path d="M5 11h13l-1 8H7l-2-8Zm13 2h2a2 2 0 0 1 0 4h-3" fill="none" stroke="#f59a23" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="skill-card-copy"><h3>Programming Languages</h3><span>2 skills</span></div>
+            </div>
+            <div class="skill-group" role="button" tabindex="0" aria-haspopup="dialog" data-skill="web" aria-label="Web development, 3 skills">
+              <div class="skill-icons" aria-hidden="true">
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="m4 3 1.6 17L12 22l6.4-2L20 3H4Z" fill="#f06429"/><path d="M8 7h8l-.3 3H9l.2 2.2h6.2l-.6 5-2.8.8-2.8-.8-.2-2.2h2.5l.1.6.4.1.4-.1.1-1H7.2L7 10h7l.1-.6H8.2L8 7Z" fill="#fff"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="m4 3 1.6 17L12 22l6.4-2L20 3H4Z" fill="#2499d5"/><path d="M8 7h8l-.3 3H9l.2 2h6.2l-.7 5-2.7.8-2.8-.8-.2-2.2h2.5l.1.6.4.1.4-.1.1-1H7.2L7 10h7l.1-.6H8.2L8 7Z" fill="#fff"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="m13.3 2-8 11h5l-.7 9 8.8-12h-5.2L13.3 2Z" fill="#f7df1e"/></svg></span>
+              </div>
+              <div class="skill-card-copy"><h3>Web Development</h3><span>3 skills</span></div>
+            </div>
+            <div class="skill-group" role="button" tabindex="0" aria-haspopup="dialog" data-skill="databases" aria-label="Data and databases, 2 skills">
+              <div class="skill-icons" aria-hidden="true">
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="3" fill="none" stroke="#75c9f3" stroke-width="2"/><path d="M5 5v13c0 1.7 3.1 3 7 3s7-1.3 7-3V5M5 11c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="#75c9f3" stroke-width="2"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="3" fill="none" stroke="#75c9f3" stroke-width="2"/><path d="M5 5v13c0 1.7 3.1 3 7 3s7-1.3 7-3V5M5 10c0 1.7 3.1 3 7 3s7-1.3 7-3M5 15c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="#75c9f3" stroke-width="2"/></svg></span>
+              </div>
+              <div class="skill-card-copy"><h3>Data &amp; Databases</h3><span>2 skills</span></div>
+            </div>
+            <div class="skill-group" role="button" tabindex="0" aria-haspopup="dialog" data-skill="foundations" aria-label="Foundations, 2 skills">
+              <div class="skill-icons" aria-hidden="true">
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z M4 7.5 12 12l8-4.5M12 12v9" fill="none" stroke="#ff9a4a" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" fill="none" stroke="#ff9a4a" stroke-linecap="round" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="#ff9a4a" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="#ff9a4a"/></svg></span>
+              </div>
+              <div class="skill-card-copy"><h3>Core Concepts</h3><span>2 skills</span></div>
+            </div>
+            <div class="skill-group" role="button" tabindex="0" aria-haspopup="dialog" data-skill="tools" aria-label="Developer tools, 2 skills">
+              <div class="skill-icons" aria-hidden="true">
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="M7 4v9c0 5 10 0 10 7m0-15v5c0 4-10 0-10 5" fill="none" stroke="#52d8f2" stroke-linecap="round" stroke-width="2"/><circle cx="7" cy="4" r="2" fill="#52d8f2"/><circle cx="17" cy="5" r="2" fill="#52d8f2"/><circle cx="7" cy="15" r="2" fill="#52d8f2"/><circle cx="17" cy="20" r="2" fill="#52d8f2"/></svg></span>
+                <span class="skill-icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z M4 7.5l8 4.7 8-4.7M12 12.2V21" fill="none" stroke="#52d8f2" stroke-linejoin="round" stroke-width="2"/></svg></span>
+              </div>
+              <div class="skill-card-copy"><h3>Developer Tools</h3><span>2 skills</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="experience-section section-wrap section-line" id="experience">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker"><span>04</span> / EXPERIENCE</div>
+              <h2>Professional <em>Experience.</em></h2>
+            </div>
+          </div>
+          <article class="experience-card">
+            <div class="experience-main">
+              <div class="experience-card-head">
+                <h3>Information Technology Intern</h3>
+                <div class="experience-meta">
+                  <span class="experience-date">2026 · 3 MONTHS</span>
+                </div>
+              </div>
+              <div class="experience-company">
+                <span class="company-mark" aria-hidden="true">ET</span>
+                <strong>Epitome Training Recruitment Consultants</strong>
+              </div>
+              <p class="experience-description">Rebuilt the company website using HTML, CSS, and JavaScript during a virtual internship, working on a live project with a team.</p>
+              <ul class="experience-details">
+                <li>Developed responsive website sections and improved the overall page structure.</li>
+                <li>Used HTML, CSS, and JavaScript to implement interactive features and page layouts.</li>
+                <li>Collaborated with the team to test, debug, document, and deliver the final project.</li>
+              </ul>
+              <div class="experience-tools">
+                <h4>Technologies &amp; Tools</h4>
+                <div class="experience-skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="coding-profiles-section section-wrap section-line" id="coding-profiles">
+          <div class="coding-profiles-heading">
+            <div class="section-kicker">COMPETITIVE PROGRAMMING</div>
+            <h2>Coding Profiles</h2>
+          </div>
+          <div class="coding-profiles-grid">
+            <article class="coding-profile-card coding-profile-leetcode">
+              <div class="coding-profile-main">
+                <span class="coding-profile-icon" aria-hidden="true">C</span>
+                <h3>LeetCode</h3>
+              </div>
+              <a href="https://leetcode.com/u/8zGC6UylDy/" target="_blank" rel="noreferrer" aria-label="View Rajesh Goud's LeetCode profile">View <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="coding-profile-card coding-profile-codechef">
+              <div class="coding-profile-main">
+                <span class="coding-profile-icon" aria-hidden="true">♛</span>
+                <h3>CodeChef</h3>
+              </div>
+              <a href="https://www.codechef.com/users/rajesh_goud1" target="_blank" rel="noreferrer" aria-label="View Rajesh Goud's CodeChef profile">View <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="coding-profile-card coding-profile-github">
+              <div class="coding-profile-main">
+                <span class="coding-profile-icon" aria-hidden="true">GH</span>
+                <h3>GitHub</h3>
+              </div>
+              <a href="https://github.com/Rajeshgoud0" target="_blank" rel="noreferrer" aria-label="View Rajesh Goud's GitHub profile">View <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </section>
+
+        <section class="education-section section-wrap section-line" id="education">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker"><span>06</span> / EDUCATION</div>
+              <h2>Building my <em>foundations.</em></h2>
+            </div>
+          </div>
+          <div class="education-list">
+            <article class="education-item">
+              <span class="education-year">EXPECTED 2028</span>
+              <div class="education-details"><h3>Bachelor of Technology</h3><p>Sreenidhi University · Computer Science</p></div>
+              <div class="education-score"><strong>8.3</strong><span>CGPA / 10</span></div>
+              <span class="education-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="education-item">
+              <span class="education-year">2024</span>
+              <div class="education-details"><h3>Intermediate · 12th Grade</h3><p>Srinidhi Junior College</p></div>
+              <div class="education-score"><strong>91.8<span>%</span></strong><span>PERCENTAGE</span></div>
+              <span class="education-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="education-item">
+              <span class="education-year">2022</span>
+              <div class="education-details"><h3>SSC · 10th Grade</h3><p>ZPHS, Solipeta</p></div>
+              <div class="education-score"><strong>7.8</strong><span>GPA / 10</span></div>
+              <span class="education-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact">
+          <div class="contact-topline"><span>LET’S CONNECT</span></div>
+          <h2>Get in Touch</h2>
+          <div class="contact-bottom">
+            <p>Open to opportunities in Software Engineering, Web Development, and Python Development.</p>
+            <div class="contact-links">
+              <div class="contact-email-row">
+                <a class="contact-email" href="mailto:rrajesh6869@gmail.com">rrajesh6869@gmail.com</a>
+                <button class="copy-email" type="button" data-copy-email="rrajesh6869@gmail.com" aria-live="polite">Copy</button>
+              </div>
+              <a class="contact-send-email" href="mailto:rrajesh6869@gmail.com">Send Email</a>
+            </div>
+          </div>
+          <div class="contact-cards">
+            <a class="contact-card contact-card-github" href="https://github.com/Rajeshgoud0" target="_blank" rel="noreferrer" aria-label="Visit Rajesh Goud's GitHub profile">
+              <span class="contact-card-icon" aria-hidden="true">GH</span><span>GitHub</span>
+            </a>
+            <a class="contact-card contact-card-linkedin" href="https://www.linkedin.com/in/rajesh-goud-b43574338/" target="_blank" rel="noreferrer" aria-label="Visit Rajesh Goud's LinkedIn profile">
+              <span class="contact-card-icon" aria-hidden="true">in</span><span>LinkedIn</span>
+            </a>
+            <a class="contact-card contact-card-resume" href="assets/rajesh-resume.pdf" target="_blank" rel="noreferrer">
+              <span class="contact-card-icon" aria-hidden="true">▤</span><span>Résumé</span>
+            </a>
+            <a class="contact-card contact-card-coding" href="#coding-profiles">
+              <span class="contact-card-icon" aria-hidden="true">&lt;/&gt;</span><span>Coding Profiles</span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <dialog class="detail-dialog" aria-labelledby="detail-title">
+        <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+        <p class="dialog-kicker"></p>
+        <h2 id="detail-title"></h2>
+        <p class="dialog-description"></p>
+        <ul class="dialog-points"></ul>
+        <div class="dialog-tags"></div>
+      </dialog>
+
+      <footer class="site-footer section-wrap">
+        <a class="wordmark" href="#home">Yarakala Rajesh</a>
+        <p>Designed &amp; built by Yarakala Rajesh</p>
+        <a href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      </footer>
+    </div>
+  </body>
+</html>
