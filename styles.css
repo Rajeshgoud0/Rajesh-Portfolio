@@ -1022,22 +1022,24 @@ button { font: inherit; }
     max-height: none;
     height: auto;
     padding: 38px 0 46px;
-    gap: 28px;
+    gap: 0;
   }
-  .hero-copy { order: 1; width: 100%; }
-  .hero-visual { order: 2; width: min(82%, 260px); aspect-ratio: .9; }
+  .hero-copy { display: contents; }
   .hero h1 {
+    order: 1;
+    width: 100%;
     max-width: 100%;
     margin-bottom: 18px;
     font-size: clamp(40px, 13vw, 52px);
     line-height: 1.02;
   }
-  .hero-role { margin: 0 0 10px; font-size: 14px; }
-  .hero-roles { gap: 8px; margin-bottom: 22px; font-size: 15px; }
+  .hero-role { order: 2; width: 100%; margin: 0 0 10px; font-size: 14px; }
+  .hero-roles { order: 3; width: 100%; gap: 8px; margin-bottom: 22px; font-size: 15px; }
   .hero-roles li::before { margin-right: 10px; }
-  .linkedin-profile-link { width: 100%; max-width: 220px; min-width: 0; padding-inline: 8px; font-size: 12px; }
-  .hero-meta { margin-top: 24px; flex-wrap: wrap; gap: 8px 16px; font-size: 9px; }
-  .hero-actions.hero-resume-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
+  .hero-meta { order: 4; width: 100%; margin: 0 0 20px; flex-wrap: wrap; gap: 8px 16px; font-size: 9px; }
+  .hero-visual { order: 5; width: min(82%, 260px); aspect-ratio: .9; margin: 0 auto 20px; }
+  .linkedin-profile-link { order: 6; justify-self: center; width: 100%; max-width: 220px; min-width: 0; margin: 0; padding-inline: 8px; font-size: 12px; }
+  .hero-actions.hero-resume-actions { order: 7; justify-self: center; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
   .hero-resume-actions .button { width: 100%; min-width: 0; padding-inline: 8px; font-size: 12px; }
   .portrait-frame { border-radius: 12px; }
 
