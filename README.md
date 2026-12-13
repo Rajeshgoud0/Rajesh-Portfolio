@@ -7,10 +7,10 @@ A responsive personal portfolio built with HTML, CSS, and JavaScript.
 From this directory, run:
 
 ```powershell
-python -m http.server 4173
+python -m http.server 5500 --bind 127.0.0.1
 ```
 
-Then open `http://localhost:4173`.
+Then open `http://127.0.0.1:5500`.
 
 ## Project files
 

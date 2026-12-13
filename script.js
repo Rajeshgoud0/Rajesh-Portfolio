@@ -2,17 +2,35 @@ const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 
 if (menuToggle && primaryNav) {
+  const closeMenu = () => {
+    menuToggle.setAttribute("aria-expanded", "false");
+    primaryNav.classList.remove("is-open");
+  };
+
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!isOpen));
     primaryNav.classList.toggle("is-open", !isOpen);
   });
 
+  menuToggle.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
+  });
+
   primaryNav.addEventListener("click", (event) => {
     if (event.target instanceof HTMLAnchorElement) {
-      menuToggle.setAttribute("aria-expanded", "false");
-      primaryNav.classList.remove("is-open");
+      closeMenu();
     }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (event.target instanceof Node && !menuToggle.contains(event.target) && !primaryNav.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
   });
 }
 
@@ -141,12 +159,22 @@ if (detailDialog) {
 
 document.querySelectorAll("[data-copy-email]").forEach((button) => {
   button.addEventListener("click", () => {
-    if (!navigator.clipboard) {
-      button.textContent = "Copy unavailable";
-      return;
-    }
+    const copy = async () => {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(button.dataset.copyEmail);
+      } else {
+        const input = document.createElement("textarea");
+        input.value = button.dataset.copyEmail;
+        input.style.position = "fixed";
+        input.style.opacity = "0";
+        document.body.appendChild(input);
+        input.select();
+        if (!document.execCommand("copy")) throw new Error("Copy command failed.");
+        input.remove();
+      }
+    };
 
-    navigator.clipboard.writeText(button.dataset.copyEmail).then(() => {
+    copy().then(() => {
       button.textContent = "Copied!";
     }).catch((error) => {
       button.textContent = "Copy failed";

@@ -573,6 +573,44 @@ button { font: inherit; }
 .featured-project-copy > p { margin: 18px 0 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .featured-project-highlights { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
 .featured-project-highlights span { padding: 6px 8px; border: 1px solid #393939; color: #d3d3d3; font: 8px var(--mono); }
+.project-actions { display: flex; margin-top: 16px; }
+.about-section { padding-top: 73px; padding-bottom: 78px; }
+.about-section .section-kicker { color: var(--lime); font: 700 14px/1.5 var(--sans); letter-spacing: .18em; }
+.about-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 38px;
+  padding: 32px;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1a1a1a, #151515);
+}
+.about-layout p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+.project-actions a {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.project-actions a:hover,
+.project-actions a:focus-visible {
+  border-color: var(--lime);
+  background: #242424;
+  transform: translateY(-2px);
+}
 .featured-project-preview { display: grid; min-height: 260px; place-items: center; overflow: hidden; aspect-ratio: 1.7; background: radial-gradient(ellipse at 50% 40%, #593338, #302326 75%); }
 .featured-project-preview .scheme-window { width: 75%; height: auto; min-height: 170px; padding: 17px 19px 13px; transform: rotate(-2deg); }
 .featured-project-preview .scheme-body { padding-top: 18px; padding-bottom: 12px; }
@@ -928,9 +966,13 @@ button { font: inherit; }
   .skills-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .coding-profiles-grid { grid-template-columns: 1fr; gap: 18px; }
   .contact-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .about-layout { grid-template-columns: 1fr; gap: 18px; }
 }
 
 @media (max-width: 600px) {
+  .about-section { padding-top: 49px; padding-bottom: 55px; }
+  .about-layout { padding: 20px 16px; }
+  .about-layout p { font-size: 13px; line-height: 1.75; }
   .skills-layout { grid-template-columns: 1fr; }
   .skills-section.section-wrap { width: calc(100% - 40px); padding-top: 49px; padding-bottom: 55px; }
   .skills-section .section-heading { margin-bottom: 25px; }
